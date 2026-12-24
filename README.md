@@ -37,7 +37,7 @@ A beginner-friendly Google Colab notebook for combining multiple image formats i
 
 ## Connect
 
-- **LinkedIn:** [Suman Bhattacharjee](https://www.linkedin.com/in/suman-bhatacharrje-a3a79719/)
+- **LinkedIn:** [suman-bhatacharrje](https://www.linkedin.com/in/suman-bhatacharrje-a3a79719/)
 - **GitHub:** [suman-bhatacharrje](https://github.com/suman-bhatacharrje)
 
 ---
